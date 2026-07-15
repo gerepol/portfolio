@@ -21,7 +21,8 @@ html {
 
 body {
     font-family: "Poppins", sans-serif;
-    background: var(--dark);
+    background: radial-gradient(circle at center, #2C2D27 0%, var(--dark) 100%);
+    background-attachment: fixed;
     color: var(--light);
     line-height: 1.7;
 }
