@@ -106,7 +106,7 @@ p {
 
 
 .hero {
-    min-height: 85vh;
+    height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -118,7 +118,7 @@ p {
     border-radius: 15px;
     overflow: hidden;
     width: 100%;
-    padding: 6rem 2rem;
+    padding: 2rem;
 }
 
 .profile-image {
