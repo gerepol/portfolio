@@ -1,7 +1,5 @@
-document.addEventListener("DOMContentLoaded", () => {
-    loadPortfolio();
-    setupMenu();
-});
+loadPortfolio();
+setupMenu();
 
 async function loadPortfolio() {
     try {
@@ -23,7 +21,6 @@ async function loadPortfolio() {
     catch (error) {
         console.error(error);
     }
-
 }
 
 function loadHero(hero) {
@@ -62,7 +59,6 @@ function loadSkills(skills) {
 
         list.appendChild(item);
     });
-
 }
 
 function loadProjects(projects) {
@@ -89,7 +85,6 @@ function loadProjects(projects) {
 
         container.appendChild(card);
     });
-
 }
 
 function loadEducation(education) {
@@ -110,7 +105,6 @@ function loadEducation(education) {
         `;
         container.appendChild(card);
     });
-
 }
 
 function loadContact(contact) {
@@ -142,7 +136,6 @@ function loadContact(contact) {
             </a>
         </p>
     `;
-
 }
 
 function setupMenu() {
@@ -152,5 +145,4 @@ function setupMenu() {
     menu.addEventListener("click", () => {
         nav.classList.toggle("active");
     });
-
 }

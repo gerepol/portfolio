@@ -7,7 +7,7 @@
   },
 
   "about": {
-    "description": "I am Gerry Paul Tolentino, a first-year Bachelor of Science in Information Technology student at Lorma Colleges. I enjoy learning web development, creating responsive websites, and designing user interfaces using tools like Figma. My goal is to continuously improve my programming skills and become a professional full-stack web developer in the future."
+    "description": "I am Gerry Paul Tolentino, a first-year Bachelor of Science in Information Technology student at Lorma Colleges. I used to be a criminology student but decided to pursue Information Technology when I first hand witnessed the power of technology in changing lives. My goal is to continuously improve my programming skills and become a full-stack web developer in the future. I aspire to be a programmer, web developer, creating responsive websites, and designing user interfaces with the use of Figma."
   },
 
   "skills": [
@@ -42,14 +42,14 @@
       "title": "Portfolio Website",
       "description": "A responsive personal portfolio website developed using HTML, CSS, and JavaScript.",
       "image": "assets/images/project1.png",
-      "link": "https://github.com/gerepol"
+      "link": "https://gerepol.github.io/portfolio"
     },
 
     {
       "title": "UI/UX Figma Designs",
       "description": "A collection of responsive UI/UX prototypes and interface designs created in Figma.",
       "image": "assets/images/project2.png",
-      "link": "https://www.figma.com/"
+      "link": "https://www.figma.com/proto/fWnGcRv6mwdWW8LUhzvc0I/Peakness?node-id=391-583&p=f&t=KOX7aEjb2IvxeqSR-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=391%3A583&show-proto-sidebar=1"
     },
 
     {
