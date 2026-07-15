@@ -1,0 +1,105 @@
+{
+  "hero": {
+    "name": "Gerry Paul Tolentino",
+    "tagline": "Aspiring Web Developer • UI/UX Enthusiast • BSIT Student",
+    "image": "assets/images/profile.jpg"
+  },
+
+  "about": {
+    "description": "I am Gerry Paul Tolentino, a first-year Bachelor of Science in Information Technology student at Lorma Colleges. I enjoy learning web development, creating responsive websites, and designing user interfaces using tools like Figma. My goal is to continuously improve my programming skills and become a professional full-stack web developer in the future."
+  },
+
+  "skills": [
+    {
+      "name": "HTML"
+    },
+    {
+      "name": "CSS"
+    },
+    {
+      "name": "JavaScript"
+    },
+    {
+      "name": "Java"
+    },
+    {
+      "name": "Git & GitHub"
+    },
+    {
+      "name": "Responsive Web Design"
+    },
+    {
+      "name": "UI/UX Design"
+    },
+    {
+      "name": "Figma"
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Portfolio Website",
+      "description": "A responsive personal portfolio website developed using HTML, CSS, and JavaScript.",
+      "image": "assets/images/project1.png",
+      "link": "https://github.com/gerepol"
+    },
+
+    {
+      "title": "UI/UX Figma Designs",
+      "description": "A collection of responsive UI/UX prototypes and interface designs created in Figma.",
+      "image": "assets/images/project2.jpg",
+      "link": "https://www.figma.com/"
+    },
+
+    {
+      "title": "Java Programming Projects",
+      "description": "Console-based Java applications including object-oriented programming exercises and academic projects.",
+      "image": "assets/images/project3.jpg",
+      "link": "https://github.com/gerepol"
+    }
+  ],
+
+  "education": [
+    {
+      "school": "Lorma Colleges",
+      "course": "Bachelor of Science in Information Technology",
+      "year": "2025 - Present",
+      "description": "Currently studying programming, web development, UI/UX design, networking, and database fundamentals."
+    },
+
+    {
+      "school": "Union Christian College",
+      "course": "Senior High School - Humanities and Social Sciences (HUMSS) Strand",
+      "year": "2019 - 2021",
+      "description": "Completed Senior High School with a focus on humanities, social sciences, and communication skills."
+    },
+
+    {
+      "school": "Union Christian College",
+      "course": "High School",
+      "year": "2017 - 2019",
+      "description": "Completed High School with a focus on academic subjects, preparing for higher education in technology."
+    },
+
+    {
+      "school": "Union Institute of Naguilian",
+      "course": "High School",
+      "year": "2014 - 2017",
+      "description": "Attended High School with a strong foundation in basic subjects and skills."
+    },
+
+    {
+      "school": "Union Institute of Naguilian",
+      "course": "Elementary School",
+      "year": "2008 - 2014",
+      "description": "Completed Elementary School with a focus on fundamental education and personal development."
+    }
+  ],
+
+  "contact": {
+    "email": "gerrypaul.tolentino@lorma.edu",
+    "phone": "09667448726",
+    "location": "Baccuit Norte, Bauang, La Union, Philippines",
+    "github": "https://github.com/gerepol"
+  }
+}
