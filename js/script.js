@@ -37,6 +37,11 @@ function loadHero(hero) {
     image.src = hero.image;
     image.alt = hero.name;
 
+    const heroSection = document.getElementById("hero");
+    heroSection.style.backgroundImage = `
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('${hero.background}')
+    `;
 }
 
 function loadAbout(about) {
@@ -141,9 +146,7 @@ function loadContact(contact) {
 }
 
 function setupMenu() {
-
     const menu = document.getElementById("menu-toggle");
-
     const nav = document.getElementById("nav-links");
 
     menu.addEventListener("click", () => {

@@ -21,8 +21,7 @@ html {
 
 body {
     font-family: "Poppins", sans-serif;
-    background: radial-gradient(circle at center, #2C2D27 0%, var(--dark) 100%);
-    background-attachment: fixed;
+    background: var(--dark);
     color: var(--light);
     line-height: 1.7;
 }
@@ -113,6 +112,13 @@ p {
     justify-content: center;
     align-items: center;
     text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 100%;
+    padding: 6rem 2rem;
 }
 
 .profile-image {

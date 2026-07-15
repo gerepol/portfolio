@@ -2,7 +2,8 @@
   "hero": {
     "name": "Gerry Paul Tolentino",
     "tagline": "Aspiring Web Developer • UI/UX Enthusiast • BSIT Student",
-    "image": "assets/images/profile.jpg"
+    "image": "assets/images/profile.jpg",
+    "background": "assets/images/hero-bg.jpg"
   },
 
   "about": {
